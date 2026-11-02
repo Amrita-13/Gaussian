@@ -8,10 +8,12 @@ To write a program to find the solution of a matrix using Gaussian Elimination.
 2. Anaconda – Python 3.7 Installation / Moodle-Code Runner
 
 ## Algorithm
-1. 
-2. 
-3. 
-4. 
+```
+Import the numpy module to use the built-in functions for calculation
+Prepare the lists from each linear equations and assign in np.array()
+Using the np.zeros() and seprate them and use it in the for loops so we can find the solutions.
+End the program
+``` 
 
 ## Program:
 ```
