@@ -8,7 +8,7 @@ To write a program to find the solution of a matrix using Gaussian Elimination.
 2. Anaconda – Python 3.7 Installation / Moodle-Code Runner
 
 ## Algorithm
-```
+
 1. **Start the program**.
 2. **Import** the necessary libraries: `numpy` (for matrix operations) and `sys` (for handling the divide-by-zero exit), and set the environment variable to limit threads.
 3. **Read the number of unknowns** `n` (the size of the square matrix).
@@ -30,7 +30,7 @@ To write a program to find the solution of a matrix using Gaussian Elimination.
    - **Normalize**: Divide by the diagonal element: `x[i] = x[i] / a[i][i]`.
 9. **Display the results**: Loop `i` from `0` to `n` and print `X0, X1, ...` with 2 decimal places.
 10. **Stop the program**.
-``` 
+ 
 
 ## Program:
 ```
